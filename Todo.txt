@@ -1,0 +1,3 @@
+cook,false
+wash,false
+code,true
